@@ -1,0 +1,27 @@
+[
+    {
+        "zone_id": 1,
+        "zone_name": "North Maharashtra Zone",
+        "zone_code": "MH-NOR"
+    },
+    {
+        "zone_id": 2,
+        "zone_name": "South Maharashtra Zone",
+        "zone_code": "MH-SOU"
+    },
+    {
+        "zone_id": 3,
+        "zone_name": "East Vidarbha Zone",
+        "zone_code": "MH-EAS"
+    },
+    {
+        "zone_id": 4,
+        "zone_name": "West Konkan Zone",
+        "zone_code": "MH-WES"
+    },
+    {
+        "zone_id": 5,
+        "zone_name": "Central Pune Zone",
+        "zone_code": "MH-CEN"
+    }
+]

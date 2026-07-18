@@ -1,0 +1,227 @@
+[
+    {
+        "ward_id": 1,
+        "zone_id": 4,
+        "ward_name": "Hadapsar Ward - 46"
+    },
+    {
+        "ward_id": 2,
+        "zone_id": 2,
+        "ward_name": "Hadapsar Ward - 36"
+    },
+    {
+        "ward_id": 3,
+        "zone_id": 3,
+        "ward_name": "Kurla Ward - 20"
+    },
+    {
+        "ward_id": 4,
+        "zone_id": 1,
+        "ward_name": "Baner Ward - 80"
+    },
+    {
+        "ward_id": 5,
+        "zone_id": 5,
+        "ward_name": "Dadar West Ward - 83"
+    },
+    {
+        "ward_id": 6,
+        "zone_id": 3,
+        "ward_name": "Kurla Ward - 53"
+    },
+    {
+        "ward_id": 7,
+        "zone_id": 5,
+        "ward_name": "Kurla Ward - 8"
+    },
+    {
+        "ward_id": 8,
+        "zone_id": 1,
+        "ward_name": "Ghatkopar Ward - 50"
+    },
+    {
+        "ward_id": 9,
+        "zone_id": 2,
+        "ward_name": "Viman Nagar Ward - 26"
+    },
+    {
+        "ward_id": 10,
+        "zone_id": 5,
+        "ward_name": "Dadar West Ward - 81"
+    },
+    {
+        "ward_id": 11,
+        "zone_id": 5,
+        "ward_name": "Shivaji Nagar Ward - 49"
+    },
+    {
+        "ward_id": 12,
+        "zone_id": 3,
+        "ward_name": "Kurla Ward - 70"
+    },
+    {
+        "ward_id": 13,
+        "zone_id": 4,
+        "ward_name": "Andheri Ward - 73"
+    },
+    {
+        "ward_id": 14,
+        "zone_id": 5,
+        "ward_name": "Andheri Ward - 50"
+    },
+    {
+        "ward_id": 15,
+        "zone_id": 3,
+        "ward_name": "Hadapsar Ward - 4"
+    },
+    {
+        "ward_id": 16,
+        "zone_id": 3,
+        "ward_name": "Baner Ward - 29"
+    },
+    {
+        "ward_id": 17,
+        "zone_id": 1,
+        "ward_name": "Ghatkopar Ward - 8"
+    },
+    {
+        "ward_id": 18,
+        "zone_id": 4,
+        "ward_name": "Deccan Ward - 46"
+    },
+    {
+        "ward_id": 19,
+        "zone_id": 5,
+        "ward_name": "Dadar West Ward - 21"
+    },
+    {
+        "ward_id": 20,
+        "zone_id": 1,
+        "ward_name": "Dadar West Ward - 85"
+    },
+    {
+        "ward_id": 21,
+        "zone_id": 2,
+        "ward_name": "Ghatkopar Ward - 69"
+    },
+    {
+        "ward_id": 22,
+        "zone_id": 1,
+        "ward_name": "Dadar West Ward - 74"
+    },
+    {
+        "ward_id": 23,
+        "zone_id": 4,
+        "ward_name": "Andheri Ward - 23"
+    },
+    {
+        "ward_id": 24,
+        "zone_id": 2,
+        "ward_name": "Dadar West Ward - 76"
+    },
+    {
+        "ward_id": 25,
+        "zone_id": 3,
+        "ward_name": "Andheri Ward - 76"
+    },
+    {
+        "ward_id": 26,
+        "zone_id": 1,
+        "ward_name": "Andheri Ward - 73"
+    },
+    {
+        "ward_id": 27,
+        "zone_id": 5,
+        "ward_name": "Hadapsar Ward - 73"
+    },
+    {
+        "ward_id": 28,
+        "zone_id": 2,
+        "ward_name": "Kurla Ward - 70"
+    },
+    {
+        "ward_id": 29,
+        "zone_id": 3,
+        "ward_name": "Hadapsar Ward - 63"
+    },
+    {
+        "ward_id": 30,
+        "zone_id": 1,
+        "ward_name": "Kothrud Ward - 8"
+    },
+    {
+        "ward_id": 31,
+        "zone_id": 2,
+        "ward_name": "Baner Ward - 29"
+    },
+    {
+        "ward_id": 32,
+        "zone_id": 1,
+        "ward_name": "Deccan Ward - 62"
+    },
+    {
+        "ward_id": 33,
+        "zone_id": 1,
+        "ward_name": "Andheri Ward - 79"
+    },
+    {
+        "ward_id": 34,
+        "zone_id": 2,
+        "ward_name": "Hadapsar Ward - 44"
+    },
+    {
+        "ward_id": 35,
+        "zone_id": 2,
+        "ward_name": "Andheri Ward - 8"
+    },
+    {
+        "ward_id": 36,
+        "zone_id": 1,
+        "ward_name": "Hadapsar Ward - 76"
+    },
+    {
+        "ward_id": 37,
+        "zone_id": 2,
+        "ward_name": "Kothrud Ward - 68"
+    },
+    {
+        "ward_id": 38,
+        "zone_id": 3,
+        "ward_name": "Kothrud Ward - 48"
+    },
+    {
+        "ward_id": 39,
+        "zone_id": 4,
+        "ward_name": "Baner Ward - 13"
+    },
+    {
+        "ward_id": 40,
+        "zone_id": 3,
+        "ward_name": "Ghatkopar Ward - 42"
+    },
+    {
+        "ward_id": 41,
+        "zone_id": 2,
+        "ward_name": "Hadapsar Ward - 94"
+    },
+    {
+        "ward_id": 42,
+        "zone_id": 4,
+        "ward_name": "Kurla Ward - 84"
+    },
+    {
+        "ward_id": 43,
+        "zone_id": 3,
+        "ward_name": "Hadapsar Ward - 91"
+    },
+    {
+        "ward_id": 44,
+        "zone_id": 5,
+        "ward_name": "Baner Ward - 46"
+    },
+    {
+        "ward_id": 45,
+        "zone_id": 2,
+        "ward_name": "Baner Ward - 23"
+    }
+]
