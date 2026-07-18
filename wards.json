@@ -1,227 +1,587 @@
 [
     {
         "ward_id": 1,
-        "zone_id": 4,
-        "ward_name": "Hadapsar Ward - 46"
+        "zone_id": 5,
+        "ward_name": "Andheri Ward - 50",
+        "ward_number": 70,
+        "ward_officer": "Nachiket Kale",
+        "office_address": "185, Chaudry Path, Mumbai, Maharashtra",
+        "contact_number": "8741148802",
+        "official_email": "nachiketkale@maharashtra.gov.in",
+        "population": 67414,
+        "area_sq_km": 3.11,
+        "num_properties": 10205
     },
     {
         "ward_id": 2,
-        "zone_id": 2,
-        "ward_name": "Hadapsar Ward - 36"
+        "zone_id": 1,
+        "ward_name": "Kurla Ward - 68",
+        "ward_number": 92,
+        "ward_officer": "Lajita Chatterjee",
+        "office_address": "786, Padmanabhan Path, Jalgaon, Maharashtra",
+        "contact_number": "7271395839",
+        "official_email": "lajitachatterjee@maharashtra.gov.in",
+        "population": 36249,
+        "area_sq_km": 11.42,
+        "num_properties": 8902
     },
     {
         "ward_id": 3,
         "zone_id": 3,
-        "ward_name": "Kurla Ward - 20"
+        "ward_name": "Deccan Ward - 95",
+        "ward_number": 15,
+        "ward_officer": "Caleb Sharaf",
+        "office_address": "783, Dash Circle, Nashik, Maharashtra",
+        "contact_number": "9480968571",
+        "official_email": "calebsharaf@maharashtra.gov.in",
+        "population": 55537,
+        "area_sq_km": 8.69,
+        "num_properties": 20415
     },
     {
         "ward_id": 4,
-        "zone_id": 1,
-        "ward_name": "Baner Ward - 80"
+        "zone_id": 3,
+        "ward_name": "Andheri Ward - 76",
+        "ward_number": 8,
+        "ward_officer": "Farhan Memon",
+        "office_address": "721, Pathak, Sangli, Maharashtra",
+        "contact_number": "8709511014",
+        "official_email": "farhanmemon@maharashtra.gov.in",
+        "population": 47251,
+        "area_sq_km": 23.4,
+        "num_properties": 7168
     },
     {
         "ward_id": 5,
-        "zone_id": 5,
-        "ward_name": "Dadar West Ward - 83"
+        "zone_id": 4,
+        "ward_name": "Deccan Ward - 40",
+        "ward_number": 45,
+        "ward_officer": "Ekaraj Bath",
+        "office_address": "503, Mann Ganj, Mumbai, Maharashtra",
+        "contact_number": "6160309911",
+        "official_email": "ekarajbath@maharashtra.gov.in",
+        "population": 70980,
+        "area_sq_km": 24.86,
+        "num_properties": 1653
     },
     {
         "ward_id": 6,
-        "zone_id": 3,
-        "ward_name": "Kurla Ward - 53"
+        "zone_id": 5,
+        "ward_name": "Kurla Ward - 1",
+        "ward_number": 85,
+        "ward_officer": "Viraj Chaudhuri",
+        "office_address": "940, Mall Marg, Jalgaon, Maharashtra",
+        "contact_number": "7965914172",
+        "official_email": "virajchaudhuri@maharashtra.gov.in",
+        "population": 44207,
+        "area_sq_km": 14.95,
+        "num_properties": 6815
     },
     {
         "ward_id": 7,
-        "zone_id": 5,
-        "ward_name": "Kurla Ward - 8"
+        "zone_id": 3,
+        "ward_name": "Shivaji Nagar Ward - 3",
+        "ward_number": 38,
+        "ward_officer": "Janya Gaba",
+        "office_address": "601, Pant Path, Sangli, Maharashtra",
+        "contact_number": "7931469703",
+        "official_email": "janyagaba@maharashtra.gov.in",
+        "population": 39077,
+        "area_sq_km": 34.17,
+        "num_properties": 12956
     },
     {
         "ward_id": 8,
         "zone_id": 1,
-        "ward_name": "Ghatkopar Ward - 50"
+        "ward_name": "Andheri Ward - 91",
+        "ward_number": 242,
+        "ward_officer": "Amara Bora",
+        "office_address": "679, Garg, Aurangabad, Maharashtra",
+        "contact_number": "6461379699",
+        "official_email": "amarabora@maharashtra.gov.in",
+        "population": 89105,
+        "area_sq_km": 14.26,
+        "num_properties": 6161
     },
     {
         "ward_id": 9,
-        "zone_id": 2,
-        "ward_name": "Viman Nagar Ward - 26"
+        "zone_id": 4,
+        "ward_name": "Kurla Ward - 84",
+        "ward_number": 82,
+        "ward_officer": "Nihal Shere",
+        "office_address": "179, Madan Marg, Sangli, Maharashtra",
+        "contact_number": "8339699130",
+        "official_email": "nihalshere@maharashtra.gov.in",
+        "population": 55967,
+        "area_sq_km": 16.38,
+        "num_properties": 23560
     },
     {
         "ward_id": 10,
-        "zone_id": 5,
-        "ward_name": "Dadar West Ward - 81"
+        "zone_id": 3,
+        "ward_name": "Hadapsar Ward - 23",
+        "ward_number": 187,
+        "ward_officer": "Ekta Bhalla",
+        "office_address": "2, Balay Ganj, Sangli, Maharashtra",
+        "contact_number": "9927672827",
+        "official_email": "ektabhalla@maharashtra.gov.in",
+        "population": 18488,
+        "area_sq_km": 8.92,
+        "num_properties": 11427
     },
     {
         "ward_id": 11,
         "zone_id": 5,
-        "ward_name": "Shivaji Nagar Ward - 49"
+        "ward_name": "Dadar West Ward - 82",
+        "ward_number": 145,
+        "ward_officer": "Nandini Loyal",
+        "office_address": "107, Kakar Zila, Latur, Maharashtra",
+        "contact_number": "9251014666",
+        "official_email": "nandiniloyal@maharashtra.gov.in",
+        "population": 96813,
+        "area_sq_km": 30.32,
+        "num_properties": 8798
     },
     {
         "ward_id": 12,
         "zone_id": 3,
-        "ward_name": "Kurla Ward - 70"
+        "ward_name": "Andheri Ward - 22",
+        "ward_number": 163,
+        "ward_officer": "Simon Tata",
+        "office_address": "907, Shanker Marg, Pune, Maharashtra",
+        "contact_number": "8579565240",
+        "official_email": "simontata@maharashtra.gov.in",
+        "population": 12987,
+        "area_sq_km": 12.08,
+        "num_properties": 9176
     },
     {
         "ward_id": 13,
-        "zone_id": 4,
-        "ward_name": "Andheri Ward - 73"
+        "zone_id": 1,
+        "ward_name": "Andheri Ward - 33",
+        "ward_number": 202,
+        "ward_officer": "Alka Dewan",
+        "office_address": "111, Yohannan Ganj, Sangli, Maharashtra",
+        "contact_number": "6151697938",
+        "official_email": "alkadewan@maharashtra.gov.in",
+        "population": 111171,
+        "area_sq_km": 18.65,
+        "num_properties": 14751
     },
     {
         "ward_id": 14,
-        "zone_id": 5,
-        "ward_name": "Andheri Ward - 50"
+        "zone_id": 2,
+        "ward_name": "Viman Nagar Ward - 64",
+        "ward_number": 226,
+        "ward_officer": "Priya Rastogi",
+        "office_address": "388, Kanda Path, Kolhapur, Maharashtra",
+        "contact_number": "9208908082",
+        "official_email": "priyarastogi@maharashtra.gov.in",
+        "population": 135695,
+        "area_sq_km": 31.97,
+        "num_properties": 19941
     },
     {
         "ward_id": 15,
-        "zone_id": 3,
-        "ward_name": "Hadapsar Ward - 4"
+        "zone_id": 2,
+        "ward_name": "Hadapsar Ward - 58",
+        "ward_number": 19,
+        "ward_officer": "Yashodhara Tak",
+        "office_address": "819, Batta Zila, Akola, Maharashtra",
+        "contact_number": "6416655712",
+        "official_email": "yashodharatak@maharashtra.gov.in",
+        "population": 15263,
+        "area_sq_km": 14.11,
+        "num_properties": 4431
     },
     {
         "ward_id": 16,
-        "zone_id": 3,
-        "ward_name": "Baner Ward - 29"
+        "zone_id": 1,
+        "ward_name": "Andheri Ward - 22",
+        "ward_number": 228,
+        "ward_officer": "Michael Dutta",
+        "office_address": "385, Bhatt Marg, Nagpur, Maharashtra",
+        "contact_number": "6687386446",
+        "official_email": "michaeldutta@maharashtra.gov.in",
+        "population": 34406,
+        "area_sq_km": 14.84,
+        "num_properties": 21107
     },
     {
         "ward_id": 17,
-        "zone_id": 1,
-        "ward_name": "Ghatkopar Ward - 8"
+        "zone_id": 4,
+        "ward_name": "Shivaji Nagar Ward - 56",
+        "ward_number": 242,
+        "ward_officer": "Lakshmi Sidhu",
+        "office_address": "670, Krishnamurthy Circle, Nagpur, Maharashtra",
+        "contact_number": "9268688902",
+        "official_email": "lakshmisidhu@maharashtra.gov.in",
+        "population": 24039,
+        "area_sq_km": 5.85,
+        "num_properties": 7735
     },
     {
         "ward_id": 18,
-        "zone_id": 4,
-        "ward_name": "Deccan Ward - 46"
+        "zone_id": 2,
+        "ward_name": "Viman Nagar Ward - 90",
+        "ward_number": 142,
+        "ward_officer": "Ishwar Yadav",
+        "office_address": "740, Oak Road, Latur, Maharashtra",
+        "contact_number": "8809311588",
+        "official_email": "ishwaryadav@maharashtra.gov.in",
+        "population": 83799,
+        "area_sq_km": 13.3,
+        "num_properties": 4142
     },
     {
         "ward_id": 19,
-        "zone_id": 5,
-        "ward_name": "Dadar West Ward - 21"
+        "zone_id": 1,
+        "ward_name": "Viman Nagar Ward - 74",
+        "ward_number": 141,
+        "ward_officer": "Chaaya Saran",
+        "office_address": "861, Setty Street, Solapur, Maharashtra",
+        "contact_number": "7158524142",
+        "official_email": "chaayasaran@maharashtra.gov.in",
+        "population": 104589,
+        "area_sq_km": 2.14,
+        "num_properties": 3871
     },
     {
         "ward_id": 20,
-        "zone_id": 1,
-        "ward_name": "Dadar West Ward - 85"
+        "zone_id": 3,
+        "ward_name": "Baner Ward - 62",
+        "ward_number": 52,
+        "ward_officer": "Adya Tella",
+        "office_address": "100, Tripathi Street, Mumbai, Maharashtra",
+        "contact_number": "7283429671",
+        "official_email": "adyatella@maharashtra.gov.in",
+        "population": 86496,
+        "area_sq_km": 39.13,
+        "num_properties": 16517
     },
     {
         "ward_id": 21,
-        "zone_id": 2,
-        "ward_name": "Ghatkopar Ward - 69"
+        "zone_id": 1,
+        "ward_name": "Ghatkopar Ward - 51",
+        "ward_number": 121,
+        "ward_officer": "Chanchal Tripathi",
+        "office_address": "501, Issac, Latur, Maharashtra",
+        "contact_number": "8197857474",
+        "official_email": "chanchaltripathi@maharashtra.gov.in",
+        "population": 111587,
+        "area_sq_km": 9.03,
+        "num_properties": 13499
     },
     {
         "ward_id": 22,
-        "zone_id": 1,
-        "ward_name": "Dadar West Ward - 74"
+        "zone_id": 3,
+        "ward_name": "Hadapsar Ward - 58",
+        "ward_number": 12,
+        "ward_officer": "Kashvi Edwin",
+        "office_address": "270, Wali Circle, Solapur, Maharashtra",
+        "contact_number": "9382824466",
+        "official_email": "kashviedwin@maharashtra.gov.in",
+        "population": 69308,
+        "area_sq_km": 33.81,
+        "num_properties": 19489
     },
     {
         "ward_id": 23,
-        "zone_id": 4,
-        "ward_name": "Andheri Ward - 23"
+        "zone_id": 1,
+        "ward_name": "Hadapsar Ward - 97",
+        "ward_number": 179,
+        "ward_officer": "Ekiya Suresh",
+        "office_address": "684, Choudhury Nagar, Pune, Maharashtra",
+        "contact_number": "6817411121",
+        "official_email": "ekiyasuresh@maharashtra.gov.in",
+        "population": 100122,
+        "area_sq_km": 32.71,
+        "num_properties": 14565
     },
     {
         "ward_id": 24,
-        "zone_id": 2,
-        "ward_name": "Dadar West Ward - 76"
+        "zone_id": 5,
+        "ward_name": "Dadar West Ward - 71",
+        "ward_number": 16,
+        "ward_officer": "Damyanti Khatri",
+        "office_address": "861, Khosla Nagar, Aurangabad, Maharashtra",
+        "contact_number": "9675004218",
+        "official_email": "damyantikhatri@maharashtra.gov.in",
+        "population": 134472,
+        "area_sq_km": 23.76,
+        "num_properties": 8721
     },
     {
         "ward_id": 25,
-        "zone_id": 3,
-        "ward_name": "Andheri Ward - 76"
+        "zone_id": 4,
+        "ward_name": "Ghatkopar Ward - 11",
+        "ward_number": 102,
+        "ward_officer": "Frederick Sunder",
+        "office_address": "925, Walia Zila, Akola, Maharashtra",
+        "contact_number": "6639127345",
+        "official_email": "fredericksunder@maharashtra.gov.in",
+        "population": 145480,
+        "area_sq_km": 32.42,
+        "num_properties": 23201
     },
     {
         "ward_id": 26,
-        "zone_id": 1,
-        "ward_name": "Andheri Ward - 73"
+        "zone_id": 5,
+        "ward_name": "Hadapsar Ward - 16",
+        "ward_number": 244,
+        "ward_officer": "Kabir Soman",
+        "office_address": "776, Gandhi Circle, Solapur, Maharashtra",
+        "contact_number": "7279491823",
+        "official_email": "kabirsoman@maharashtra.gov.in",
+        "population": 65545,
+        "area_sq_km": 32.72,
+        "num_properties": 5134
     },
     {
         "ward_id": 27,
-        "zone_id": 5,
-        "ward_name": "Hadapsar Ward - 73"
+        "zone_id": 1,
+        "ward_name": "Viman Nagar Ward - 11",
+        "ward_number": 175,
+        "ward_officer": "Pallavi Kakar",
+        "office_address": "446, Iyer Circle, Nashik, Maharashtra",
+        "contact_number": "7995616775",
+        "official_email": "pallavikakar@maharashtra.gov.in",
+        "population": 77603,
+        "area_sq_km": 14.15,
+        "num_properties": 24825
     },
     {
         "ward_id": 28,
-        "zone_id": 2,
-        "ward_name": "Kurla Ward - 70"
+        "zone_id": 1,
+        "ward_name": "Kothrud Ward - 50",
+        "ward_number": 143,
+        "ward_officer": "Mohini Prakash",
+        "office_address": "407, Varughese Chowk, Amravati, Maharashtra",
+        "contact_number": "8396568375",
+        "official_email": "mohiniprakash@maharashtra.gov.in",
+        "population": 146233,
+        "area_sq_km": 19.41,
+        "num_properties": 1405
     },
     {
         "ward_id": 29,
-        "zone_id": 3,
-        "ward_name": "Hadapsar Ward - 63"
+        "zone_id": 5,
+        "ward_name": "Baner Ward - 67",
+        "ward_number": 201,
+        "ward_officer": "Jai Kota",
+        "office_address": "430, Bhatt Ganj, Pune, Maharashtra",
+        "contact_number": "9260677223",
+        "official_email": "jaikota@maharashtra.gov.in",
+        "population": 48849,
+        "area_sq_km": 23.53,
+        "num_properties": 20093
     },
     {
         "ward_id": 30,
         "zone_id": 1,
-        "ward_name": "Kothrud Ward - 8"
+        "ward_name": "Kothrud Ward - 73",
+        "ward_number": 200,
+        "ward_officer": "Ansh Karpe",
+        "office_address": "104, Kannan, Ahmednagar, Maharashtra",
+        "contact_number": "8675132064",
+        "official_email": "anshkarpe@maharashtra.gov.in",
+        "population": 100143,
+        "area_sq_km": 35.36,
+        "num_properties": 9655
     },
     {
         "ward_id": 31,
-        "zone_id": 2,
-        "ward_name": "Baner Ward - 29"
+        "zone_id": 4,
+        "ward_name": "Kurla Ward - 74",
+        "ward_number": 156,
+        "ward_officer": "Ekavir Bhargava",
+        "office_address": "485, Bir Ganj, Mumbai, Maharashtra",
+        "contact_number": "7395723682",
+        "official_email": "ekavirbhargava@maharashtra.gov.in",
+        "population": 115637,
+        "area_sq_km": 7.47,
+        "num_properties": 20944
     },
     {
         "ward_id": 32,
-        "zone_id": 1,
-        "ward_name": "Deccan Ward - 62"
+        "zone_id": 4,
+        "ward_name": "Shivaji Nagar Ward - 51",
+        "ward_number": 228,
+        "ward_officer": "Ganga Bobal",
+        "office_address": "901, Khanna Circle, Kolhapur, Maharashtra",
+        "contact_number": "7152925780",
+        "official_email": "gangabobal@maharashtra.gov.in",
+        "population": 134575,
+        "area_sq_km": 36.99,
+        "num_properties": 13204
     },
     {
         "ward_id": 33,
         "zone_id": 1,
-        "ward_name": "Andheri Ward - 79"
+        "ward_name": "Andheri Ward - 39",
+        "ward_number": 80,
+        "ward_officer": "Vedika Kala",
+        "office_address": "288, Deo Circle, Akola, Maharashtra",
+        "contact_number": "9847520637",
+        "official_email": "vedikakala@maharashtra.gov.in",
+        "population": 35747,
+        "area_sq_km": 38.95,
+        "num_properties": 8469
     },
     {
         "ward_id": 34,
         "zone_id": 2,
-        "ward_name": "Hadapsar Ward - 44"
+        "ward_name": "Ghatkopar Ward - 96",
+        "ward_number": 114,
+        "ward_officer": "Xavier Solanki",
+        "office_address": "793, Gupta Marg, Akola, Maharashtra",
+        "contact_number": "8389287503",
+        "official_email": "xaviersolanki@maharashtra.gov.in",
+        "population": 119254,
+        "area_sq_km": 24.99,
+        "num_properties": 3925
     },
     {
         "ward_id": 35,
         "zone_id": 2,
-        "ward_name": "Andheri Ward - 8"
+        "ward_name": "Kurla Ward - 28",
+        "ward_number": 234,
+        "ward_officer": "Gunbir Sankar",
+        "office_address": "844, Sampath Path, Aurangabad, Maharashtra",
+        "contact_number": "9915499713",
+        "official_email": "gunbirsankar@maharashtra.gov.in",
+        "population": 145397,
+        "area_sq_km": 34.95,
+        "num_properties": 2841
     },
     {
         "ward_id": 36,
-        "zone_id": 1,
-        "ward_name": "Hadapsar Ward - 76"
+        "zone_id": 5,
+        "ward_name": "Hadapsar Ward - 9",
+        "ward_number": 80,
+        "ward_officer": "Unni Bhagat",
+        "office_address": "727, Bhat Zila, Amravati, Maharashtra",
+        "contact_number": "9245652883",
+        "official_email": "unnibhagat@maharashtra.gov.in",
+        "population": 147438,
+        "area_sq_km": 35.41,
+        "num_properties": 1948
     },
     {
         "ward_id": 37,
         "zone_id": 2,
-        "ward_name": "Kothrud Ward - 68"
+        "ward_name": "Dadar West Ward - 26",
+        "ward_number": 215,
+        "ward_officer": "Harinakshi Chopra",
+        "office_address": "60, Handa Ganj, Nashik, Maharashtra",
+        "contact_number": "6590108029",
+        "official_email": "harinakshichopra@maharashtra.gov.in",
+        "population": 23253,
+        "area_sq_km": 36.89,
+        "num_properties": 24089
     },
     {
         "ward_id": 38,
-        "zone_id": 3,
-        "ward_name": "Kothrud Ward - 48"
+        "zone_id": 2,
+        "ward_name": "Ghatkopar Ward - 48",
+        "ward_number": 211,
+        "ward_officer": "Saumya Dey",
+        "office_address": "476, Goswami Marg, Amravati, Maharashtra",
+        "contact_number": "9782266083",
+        "official_email": "saumyadey@maharashtra.gov.in",
+        "population": 42472,
+        "area_sq_km": 27.88,
+        "num_properties": 8927
     },
     {
         "ward_id": 39,
-        "zone_id": 4,
-        "ward_name": "Baner Ward - 13"
+        "zone_id": 3,
+        "ward_name": "Kurla Ward - 77",
+        "ward_number": 115,
+        "ward_officer": "Turvi Krish",
+        "office_address": "182, Savant Zila, Akola, Maharashtra",
+        "contact_number": "9730157871",
+        "official_email": "turvikrish@maharashtra.gov.in",
+        "population": 101687,
+        "area_sq_km": 15.08,
+        "num_properties": 9475
     },
     {
         "ward_id": 40,
-        "zone_id": 3,
-        "ward_name": "Ghatkopar Ward - 42"
+        "zone_id": 1,
+        "ward_name": "Ghatkopar Ward - 4",
+        "ward_number": 99,
+        "ward_officer": "Chandresh Zachariah",
+        "office_address": "51, Chander Nagar, Nagpur, Maharashtra",
+        "contact_number": "7337673911",
+        "official_email": "chandreshzachariah@maharashtra.gov.in",
+        "population": 69011,
+        "area_sq_km": 27.75,
+        "num_properties": 9817
     },
     {
         "ward_id": 41,
-        "zone_id": 2,
-        "ward_name": "Hadapsar Ward - 94"
+        "zone_id": 4,
+        "ward_name": "Deccan Ward - 3",
+        "ward_number": 222,
+        "ward_officer": "Ojas Ray",
+        "office_address": "800, Srivastava Chowk, Ahmednagar, Maharashtra",
+        "contact_number": "6609057994",
+        "official_email": "ojasray@maharashtra.gov.in",
+        "population": 44685,
+        "area_sq_km": 26.6,
+        "num_properties": 20698
     },
     {
         "ward_id": 42,
-        "zone_id": 4,
-        "ward_name": "Kurla Ward - 84"
+        "zone_id": 1,
+        "ward_name": "Dadar West Ward - 33",
+        "ward_number": 156,
+        "ward_officer": "Nandini Bhargava",
+        "office_address": "825, Raghavan Street, Thane, Maharashtra",
+        "contact_number": "8555059083",
+        "official_email": "nandinibhargava@maharashtra.gov.in",
+        "population": 108690,
+        "area_sq_km": 34.36,
+        "num_properties": 16040
     },
     {
         "ward_id": 43,
         "zone_id": 3,
-        "ward_name": "Hadapsar Ward - 91"
+        "ward_name": "Dadar West Ward - 60",
+        "ward_number": 78,
+        "ward_officer": "Madhavi Lanka",
+        "office_address": "694, Mangal Chowk, Amravati, Maharashtra",
+        "contact_number": "9727588309",
+        "official_email": "madhavilanka@maharashtra.gov.in",
+        "population": 36820,
+        "area_sq_km": 2.28,
+        "num_properties": 22704
     },
     {
         "ward_id": 44,
-        "zone_id": 5,
-        "ward_name": "Baner Ward - 46"
+        "zone_id": 3,
+        "ward_name": "Deccan Ward - 83",
+        "ward_number": 153,
+        "ward_officer": "Vidhi Dubey",
+        "office_address": "624, Minhas Ganj, Thane, Maharashtra",
+        "contact_number": "8834883010",
+        "official_email": "vidhidubey@maharashtra.gov.in",
+        "population": 38338,
+        "area_sq_km": 20.31,
+        "num_properties": 12019
     },
     {
         "ward_id": 45,
-        "zone_id": 2,
-        "ward_name": "Baner Ward - 23"
+        "zone_id": 3,
+        "ward_name": "Andheri Ward - 36",
+        "ward_number": 67,
+        "ward_officer": "Dalbir Bhat",
+        "office_address": "672, Bhandari Path, Sangli, Maharashtra",
+        "contact_number": "8302250101",
+        "official_email": "dalbirbhat@maharashtra.gov.in",
+        "population": 49303,
+        "area_sq_km": 21.66,
+        "num_properties": 8874
     }
 ]

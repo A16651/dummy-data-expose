@@ -2,26 +2,66 @@
     {
         "zone_id": 1,
         "zone_name": "North Maharashtra Zone",
-        "zone_code": "MH-NOR"
+        "zone_code": "MH-NOR",
+        "zone_office_address": "177, Kapoor Ganj, Kolhapur, Maharashtra",
+        "zone_commissioner": "Aryan Maharaj",
+        "contact_number": "7300951978",
+        "official_email": "northmaharashtrazone@maharashtra.gov.in",
+        "population": 1353357,
+        "area_sq_km": 196.72,
+        "established_year": 2016,
+        "headquarters": "Aurangabad"
     },
     {
         "zone_id": 2,
         "zone_name": "South Maharashtra Zone",
-        "zone_code": "MH-SOU"
+        "zone_code": "MH-SOU",
+        "zone_office_address": "36, Sami, Jalgaon, Maharashtra",
+        "zone_commissioner": "Harsh Chahal",
+        "contact_number": "7795009888",
+        "official_email": "southmaharashtrazone@maharashtra.gov.in",
+        "population": 1437760,
+        "area_sq_km": 319.38,
+        "established_year": 2016,
+        "headquarters": "Nagpur"
     },
     {
         "zone_id": 3,
         "zone_name": "East Vidarbha Zone",
-        "zone_code": "MH-EAS"
+        "zone_code": "MH-EAS",
+        "zone_office_address": "491, Kaul Ganj, Mumbai, Maharashtra",
+        "zone_commissioner": "Ayushman Chander",
+        "contact_number": "6400407178",
+        "official_email": "eastvidarbhazone@maharashtra.gov.in",
+        "population": 1806482,
+        "area_sq_km": 116.85,
+        "established_year": 1972,
+        "headquarters": "Amravati"
     },
     {
         "zone_id": 4,
         "zone_name": "West Konkan Zone",
-        "zone_code": "MH-WES"
+        "zone_code": "MH-WES",
+        "zone_office_address": "906, Sen Ganj, Ahmednagar, Maharashtra",
+        "zone_commissioner": "Rushil Saini",
+        "contact_number": "7777267364",
+        "official_email": "westkonkanzone@maharashtra.gov.in",
+        "population": 2480261,
+        "area_sq_km": 485.11,
+        "established_year": 1984,
+        "headquarters": "Satara"
     },
     {
         "zone_id": 5,
         "zone_name": "Central Pune Zone",
-        "zone_code": "MH-CEN"
+        "zone_code": "MH-CEN",
+        "zone_office_address": "731, Oak Marg, Kolhapur, Maharashtra",
+        "zone_commissioner": "Abeer Dutta",
+        "contact_number": "9684671539",
+        "official_email": "centralpunezone@maharashtra.gov.in",
+        "population": 2232893,
+        "area_sq_km": 232.66,
+        "established_year": 1996,
+        "headquarters": "Ahmednagar"
     }
 ]
