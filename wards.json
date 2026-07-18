@@ -1,0 +1,227 @@
+[
+    {
+        "ward_id":1,
+        "zone_id":2,
+        "ward_name":"Ghatkopar Ward - 63"
+    },
+    {
+        "ward_id":2,
+        "zone_id":5,
+        "ward_name":"Ghatkopar Ward - 6"
+    },
+    {
+        "ward_id":3,
+        "zone_id":1,
+        "ward_name":"Kurla Ward - 8"
+    },
+    {
+        "ward_id":4,
+        "zone_id":5,
+        "ward_name":"Dadar West Ward - 35"
+    },
+    {
+        "ward_id":5,
+        "zone_id":2,
+        "ward_name":"Kurla Ward - 92"
+    },
+    {
+        "ward_id":6,
+        "zone_id":5,
+        "ward_name":"Hadapsar Ward - 90"
+    },
+    {
+        "ward_id":7,
+        "zone_id":5,
+        "ward_name":"Viman Nagar Ward - 86"
+    },
+    {
+        "ward_id":8,
+        "zone_id":5,
+        "ward_name":"Shivaji Nagar Ward - 17"
+    },
+    {
+        "ward_id":9,
+        "zone_id":4,
+        "ward_name":"Andheri Ward - 13"
+    },
+    {
+        "ward_id":10,
+        "zone_id":5,
+        "ward_name":"Viman Nagar Ward - 26"
+    },
+    {
+        "ward_id":11,
+        "zone_id":4,
+        "ward_name":"Kothrud Ward - 73"
+    },
+    {
+        "ward_id":12,
+        "zone_id":3,
+        "ward_name":"Dadar West Ward - 18"
+    },
+    {
+        "ward_id":13,
+        "zone_id":4,
+        "ward_name":"Dadar West Ward - 77"
+    },
+    {
+        "ward_id":14,
+        "zone_id":3,
+        "ward_name":"Baner Ward - 12"
+    },
+    {
+        "ward_id":15,
+        "zone_id":2,
+        "ward_name":"Ghatkopar Ward - 57"
+    },
+    {
+        "ward_id":16,
+        "zone_id":5,
+        "ward_name":"Ghatkopar Ward - 86"
+    },
+    {
+        "ward_id":17,
+        "zone_id":4,
+        "ward_name":"Hadapsar Ward - 61"
+    },
+    {
+        "ward_id":18,
+        "zone_id":3,
+        "ward_name":"Baner Ward - 5"
+    },
+    {
+        "ward_id":19,
+        "zone_id":2,
+        "ward_name":"Baner Ward - 82"
+    },
+    {
+        "ward_id":20,
+        "zone_id":5,
+        "ward_name":"Kothrud Ward - 78"
+    },
+    {
+        "ward_id":21,
+        "zone_id":1,
+        "ward_name":"Kurla Ward - 29"
+    },
+    {
+        "ward_id":22,
+        "zone_id":3,
+        "ward_name":"Shivaji Nagar Ward - 46"
+    },
+    {
+        "ward_id":23,
+        "zone_id":1,
+        "ward_name":"Andheri Ward - 46"
+    },
+    {
+        "ward_id":24,
+        "zone_id":3,
+        "ward_name":"Viman Nagar Ward - 12"
+    },
+    {
+        "ward_id":25,
+        "zone_id":1,
+        "ward_name":"Andheri Ward - 80"
+    },
+    {
+        "ward_id":26,
+        "zone_id":3,
+        "ward_name":"Deccan Ward - 76"
+    },
+    {
+        "ward_id":27,
+        "zone_id":4,
+        "ward_name":"Shivaji Nagar Ward - 70"
+    },
+    {
+        "ward_id":28,
+        "zone_id":5,
+        "ward_name":"Dadar West Ward - 44"
+    },
+    {
+        "ward_id":29,
+        "zone_id":1,
+        "ward_name":"Kothrud Ward - 5"
+    },
+    {
+        "ward_id":30,
+        "zone_id":2,
+        "ward_name":"Baner Ward - 47"
+    },
+    {
+        "ward_id":31,
+        "zone_id":3,
+        "ward_name":"Viman Nagar Ward - 30"
+    },
+    {
+        "ward_id":32,
+        "zone_id":4,
+        "ward_name":"Viman Nagar Ward - 24"
+    },
+    {
+        "ward_id":33,
+        "zone_id":4,
+        "ward_name":"Viman Nagar Ward - 12"
+    },
+    {
+        "ward_id":34,
+        "zone_id":1,
+        "ward_name":"Shivaji Nagar Ward - 18"
+    },
+    {
+        "ward_id":35,
+        "zone_id":2,
+        "ward_name":"Shivaji Nagar Ward - 70"
+    },
+    {
+        "ward_id":36,
+        "zone_id":1,
+        "ward_name":"Ghatkopar Ward - 19"
+    },
+    {
+        "ward_id":37,
+        "zone_id":3,
+        "ward_name":"Ghatkopar Ward - 45"
+    },
+    {
+        "ward_id":38,
+        "zone_id":3,
+        "ward_name":"Viman Nagar Ward - 37"
+    },
+    {
+        "ward_id":39,
+        "zone_id":1,
+        "ward_name":"Viman Nagar Ward - 48"
+    },
+    {
+        "ward_id":40,
+        "zone_id":5,
+        "ward_name":"Dadar West Ward - 5"
+    },
+    {
+        "ward_id":41,
+        "zone_id":5,
+        "ward_name":"Ghatkopar Ward - 54"
+    },
+    {
+        "ward_id":42,
+        "zone_id":3,
+        "ward_name":"Ghatkopar Ward - 45"
+    },
+    {
+        "ward_id":43,
+        "zone_id":1,
+        "ward_name":"Viman Nagar Ward - 17"
+    },
+    {
+        "ward_id":44,
+        "zone_id":3,
+        "ward_name":"Kothrud Ward - 27"
+    },
+    {
+        "ward_id":45,
+        "zone_id":1,
+        "ward_name":"Andheri Ward - 9"
+    }
+]
